@@ -1,0 +1,7 @@
+
+# Example: override or extend DEFAULT_PROFILES from simulation.py
+# Not yet wired in v1; you can load this in a custom builder.
+- name: Alice
+  role: curious student
+  personality: enthusiastic, collaborative
+  goal: learn new concepts
